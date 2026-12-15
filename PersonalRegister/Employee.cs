@@ -21,6 +21,7 @@ namespace PersonalRegister
             {
                 throw new ArgumentException("Invalid name!");
             }
+
             Id = _nextId;
             SetSalary(salary);
             _nextId++;
