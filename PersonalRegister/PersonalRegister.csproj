@@ -7,4 +7,12 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <EditorConfigFiles Remove="C:\Users\hossa\source\repos\PersonalRegister\PersonalRegister\.editorconfig" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="C:\Users\hossa\source\repos\PersonalRegister\PersonalRegister\.editorconfig" />
+  </ItemGroup>
+
 </Project>
